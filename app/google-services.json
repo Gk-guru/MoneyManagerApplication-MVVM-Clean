@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "927659530894",
+    "project_id": "moneyguru-29fa3",
+    "storage_bucket": "moneyguru-29fa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927659530894:android:b131457e8f3cceb48bc7df",
+        "android_client_info": {
+          "package_name": "com.android.moneyguru"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "927659530894-hd3sb9t5r95f5sahd1iv6e99bin3q4kb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.android.moneyguru",
+            "certificate_hash": "2ab346b343a85af37453d7084914af33cf0ccc65"
+          }
+        },
+        {
+          "client_id": "927659530894-4k28lte2ecmo1g11sh3miectl7b1t7ts.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARY1CN7ycMqPwiGe-eZMol6FMW6ogBQDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "927659530894-4k28lte2ecmo1g11sh3miectl7b1t7ts.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
